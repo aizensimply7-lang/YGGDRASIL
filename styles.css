@@ -1,0 +1,4 @@
+.yggdrasil-view { padding: 0 !important; overflow: hidden; background: #010807; }
+.yggdrasil-view iframe { width: 100%; height: 100%; border: 0; display: block; }
+
+.is-phone .workspace-leaf-content .view-content.yggdrasil-view { padding-bottom: calc(env(safe-area-inset-bottom, 0px) + 56px) !important; box-sizing: border-box; }
